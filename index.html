@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Contact Form</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <main class="page">
+
+    <section class="contact-card" aria-labelledby="contact-title">
+
+      <h1 id="contact-title">Contact Us</h1>
+
+      <form id="contact-form" novalidate>
+
+        <!-- First Name -->
+        <div class="form-group">
+          <label for="first-name">
+            First Name <span aria-hidden="true">*</span>
+          </label>
+
+          <input
+            type="text"
+            id="first-name"
+            name="firstName"
+            autocomplete="given-name"
+            aria-describedby="first-name-error"
+          >
+
+          <p
+            class="error-message"
+            id="first-name-error"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <!-- Last Name -->
+        <div class="form-group">
+          <label for="last-name">
+            Last Name <span aria-hidden="true">*</span>
+          </label>
+
+          <input
+            type="text"
+            id="last-name"
+            name="lastName"
+            autocomplete="family-name"
+            aria-describedby="last-name-error"
+          >
+
+          <p
+            class="error-message"
+            id="last-name-error"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group full-width">
+          <label for="email">
+            Email Address <span aria-hidden="true">*</span>
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            aria-describedby="email-error"
+          >
+
+          <p
+            class="error-message"
+            id="email-error"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <!-- Query Type -->
+        <fieldset class="form-group query-group">
+
+          <legend>
+            Query Type <span aria-hidden="true">*</span>
+          </legend>
+
+          <div class="query-options">
+
+            <label class="radio-card">
+              <input
+                type="radio"
+                name="queryType"
+                value="general"
+              >
+
+              <span class="custom-radio"></span>
+
+              <span>General Enquiry</span>
+            </label>
+
+            <label class="radio-card">
+              <input
+                type="radio"
+                name="queryType"
+                value="support"
+              >
+
+              <span class="custom-radio"></span>
+
+              <span>Support Request</span>
+            </label>
+
+          </div>
+
+          <p
+            class="error-message"
+            id="query-error"
+            aria-live="polite"
+          ></p>
+
+        </fieldset>
+
+        <!-- Message -->
+        <div class="form-group full-width">
+
+          <label for="message">
+            Message <span aria-hidden="true">*</span>
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            aria-describedby="message-error"
+          ></textarea>
+
+          <p
+            class="error-message"
+            id="message-error"
+            aria-live="polite"
+          ></p>
+
+        </div>
+
+        <!-- Consent -->
+        <div class="consent-group full-width">
+
+          <label class="checkbox-label">
+
+            <input
+              type="checkbox"
+              id="consent"
+              name="consent"
+              aria-describedby="consent-error"
+            >
+
+            <span class="custom-checkbox"></span>
+
+            <span>
+              I consent to being contacted by the team
+              <span aria-hidden="true">*</span>
+            </span>
+
+          </label>
+
+          <p
+            class="error-message"
+            id="consent-error"
+            aria-live="polite"
+          ></p>
+
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="submit-button">
+          Submit
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- Success Message -->
+  <div
+    class="success-message"
+    id="success-message"
+    role="status"
+    aria-live="polite"
+    aria-atomic="true"
+  >
+    <div class="success-title">
+      <span class="success-icon">✓</span>
+      Message Sent!
+    </div>
+
+    <p>
+      Thanks for completing the form. We'll be in touch soon!
+    </p>
+  </div>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
